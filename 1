@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang=”ko“>
+<head>
+
+<meta charset=”UTF-8“>
+
+<meta name=”viewport“
+content=”width=device-width, initial-scale=1.0“>
+
+<title>Global Geopolitics</title>
+
+<link rel=”stylesheet“ href=”style.css“>
+
+</head>
+
+<body>
+
+<div id=”globeViz“></div>
+
+<script type=”module“ src=”main.js“></script>
+
+</body>
+
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    overflow:hidden;
+
+    background:black;
+
+    font-family:Arial, sans-serif;
+
+}
+
+#globeViz{
+
+    width:100vw;
+
+    height:100vh;
+
+}
+import Globe from ”https://esm.sh/globe.gl“;
+
+const globe = Globe()
+
+(document.getElementById(”globeViz“))
+
+.globeImageUrl(”https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg“)
+
+.backgroundImageUrl(”https://unpkg.com/three-globe/example/img/night-sky.png“);
+esm.sh
